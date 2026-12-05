@@ -35,17 +35,16 @@ export default function HomePage() {
   return (
     <>
       <Helmet>
-        <title>LexiLaw – Legal Dictionary | By Aqsa Zam Zam Mirza Johar Baig</title>
-        <meta name="description" content="LexiLaw by Aqsa Mirza is a comprehensive legal dictionary with plain-English definitions, examples, and A–Z browsing of hundreds of legal terms. Free forever." />
-        <meta name="keywords" content="Law Dictionary, Legal Terms, Aqsa Zam Zam Mirza Johar Baig, Aqsa Mirza, BA LLB, Legal Researcher" />
+        <title>LexiLaw Legal Dictionary | Aqsa Zam Zam Mirza Johar Baig</title>
+        <meta name="description" content="Look up plain-English legal definitions and examples in LexiLaw by Aqsa Mirza. Search for a term or browse the dictionary from A to Z." />
         <meta name="author" content="Aqsa Zam Zam Mirza Johar Baig" />
         <link rel="canonical" href={`${BASE_URL}/`} />
 
         {/* Open Graph – complete set */}
         <meta property="og:type" content="website" />
         <meta property="og:url" content={`${BASE_URL}/`} />
-        <meta property="og:title" content="LexiLaw – Legal Dictionary by Aqsa Mirza" />
-        <meta property="og:description" content="Browse hundreds of legal terms explained in plain English by Aqsa Zam Zam Mirza Johar Baig. Free legal dictionary with search and bookmarks." />
+        <meta property="og:title" content="LexiLaw Legal Dictionary | Aqsa Zam Zam Mirza Johar Baig" />
+        <meta property="og:description" content="Look up plain-English legal definitions and examples in LexiLaw by Aqsa Mirza. Search for a term or browse the dictionary from A to Z." />
         <meta property="og:image" content={OG_IMAGE} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
@@ -56,19 +55,17 @@ export default function HomePage() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@aqsamirza08" />
         <meta name="twitter:creator" content="@aqsamirza08" />
-        <meta name="twitter:title" content="LexiLaw – Legal Dictionary by Aqsa Mirza" />
-        <meta name="twitter:description" content="Browse hundreds of legal terms explained in plain English by Aqsa Zam Zam Mirza Johar Baig. Free legal dictionary with search and bookmarks." />
+        <meta name="twitter:title" content="LexiLaw Legal Dictionary | Aqsa Zam Zam Mirza Johar Baig" />
+        <meta name="twitter:description" content="Look up plain-English legal definitions and examples in LexiLaw by Aqsa Mirza. Search for a term or browse the dictionary from A to Z." />
         <meta name="twitter:image" content={OG_IMAGE} />
       </Helmet>
 
       {/* Hero */}
       <section className="hero">
         <div className="container">
-          <p className="hero__eyebrow">The Legal Reference You Need</p>
-          <h1 className="hero__title">Law, Explained<br />in Plain English</h1>
+          <h1 className="hero__title">LexiLaw Legal Dictionary</h1>
           <p className="hero__subtitle">
-            Browse hundreds of legal terms — clearly defined with real-world examples.
-            Bookmark your favorites. Search instantly. Created by <strong>Aqsa Zam Zam Mirza Johar Baig</strong>.
+            Look up legal terms with plain-English definitions and examples. Search for a word you encountered or browse the dictionary from A to Z. Created by <strong>Aqsa Zam Zam Mirza Johar Baig</strong>.
           </p>
 
           <div style={{
